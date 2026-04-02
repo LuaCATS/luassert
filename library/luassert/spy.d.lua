@@ -29,7 +29,7 @@ function spy:called(times, compare) end
 function spy:called_with(args) end
 
 ---Check that the spy returned the provided values
----@pasram ... any An array of values that are expected to have been returned by this spy
+---@param ... any An array of values that are expected to have been returned by this spy
 ---@return boolean did If this spy did return the provided values.
 ---@return any[] returns If `did == false`, this will be an array of the values *last* returned by this spy. If `did == true`, this will be an array of the values returned by the matching call of this spy.
 function spy:returned_with(...) end
