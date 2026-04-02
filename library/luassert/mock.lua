@@ -25,4 +25,14 @@ function mock(object, doStubs, func, self, key) end
 ---@return luassert.mockeds
 function mock.new(object, doStubs, func, self, key) end
 
+---Clear all spy/stub call histories on a mocked object.
+---@param object luassert.mockeds The mocked object to clear
+---@return luassert.mockeds object The same object, for chaining
+function mock.clear(object) end
+
+---Revert all spies/stubs in a mocked object back to their original functions.
+---@param object luassert.mockeds The mocked object to revert
+---@return luassert.mockeds object The same object, for chaining
+function mock.revert(object) end
+
 return mock

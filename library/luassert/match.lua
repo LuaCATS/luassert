@@ -154,7 +154,7 @@ match.is_true = match.True
 ---Check that the value is `false`.
 ---@return boolean isFalse
 function match.False() end
-match.is.True = match.False
+match.is.False = match.False
 match.is_false = match.False
 
 ---Check that the value is `nil`.
